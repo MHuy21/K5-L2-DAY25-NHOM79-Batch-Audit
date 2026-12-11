@@ -11,9 +11,7 @@ Mỗi người có một mã vai `P1` … `P3`; dùng đúng mã này trong mọ
 | --- | --- | --- | --- |
 | 2A202603301 | Dương Mạnh Huy | P1 | Máy chung, script đo cả lô, rút QC, diagnosis, khóa và nộp bài |
 | 2A202603307 | Phạm Minh Quân | P2 | Kế hoạch, luật quyết định, báo cáo lỗi model, slide |
-|  | Nguyễn Chí Tài | P3 | T1, nhật ký và ngân sách, gộp QC, phiếu lỗi |
-
-> Tài điền MSSV vào ô trống trước 17:15 rồi xóa dòng này.
+| 2A202603223 | Nguyễn Chí Tài | P3 | T1, nhật ký và ngân sách, gộp QC, phiếu lỗi |
 
 ## Chia vòng
 
