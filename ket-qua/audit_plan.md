@@ -59,4 +59,8 @@ Cách rút box (chỉ lấy box trong bán kính 50 m): vòng 2 mở 3 box bị 
 
 ## 5. Thay đổi sau khóa (ghi giờ và lý do)
 
--
+- thay đổi 14:53: quy tắc L-Z cho Cyclist và Pedestrian cần cả hai điều kiện (lệch tham chiếu và cách đất) vì tham chiếu đổi theo địa hình.
+- thay đổi 14:53: quy tắc L-SIZE cho Car chỉ cảnh báo khi lô cũng lệch > 8% so với cỡ điển hình VF, vì lo2 khớp cỡ điển hình nhưng khác trung vị các lô còn lại.
+- thay đổi 14:53: đo L-XY bằng độ dịch làm điểm LiDAR nằm trong box nhiều nhất (thay cho tâm điểm trong box), vì tâm điểm bị kéo về phía mặt xe nhìn thấy.
+- thay đổi 14:53: thêm quy tắc xoay Car > 10° (L-YAW) để không bỏ sót lỗi hướng không đảo đầu đuôi.
+- thay đổi 14:53: quy tắc tỉ lệ cờ dùng box < 5 điểm và box trùng (ngưỡng ≥ 10% và gấp > 2 lần), bỏ E2 và E3 vì đã có quy tắc L-Z và L-SIZE.

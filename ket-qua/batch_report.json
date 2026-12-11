@@ -1,0 +1,159 @@
+[
+  {
+    "lot": "lo1",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "median_base_car": -1.627,
+      "n_car": 141,
+      "above_ground_car": 0.068,
+      "median_base_cyclist": -1.183,
+      "n_cyclist": 69,
+      "above_ground_cyclist": 0.209,
+      "ref_cyclist": -1.56,
+      "goi_y_dz_cyclist": -0.21,
+      "median_base_pedestrian": -1.14,
+      "n_pedestrian": 9,
+      "above_ground_pedestrian": 0.125
+    },
+    "rule": "batch_rule_base"
+  },
+  {
+    "lot": "lo1",
+    "flag": true,
+    "type": "L-XY",
+    "evidence": {
+      "n_car": 118,
+      "fit_dx": -0.4,
+      "fit_dy": 0.3,
+      "peers_dx": -0.05,
+      "peers_dy": 0.0,
+      "goi_y_dx": -0.35,
+      "goi_y_dy": 0.3
+    },
+    "rule": "batch_rule_xy"
+  },
+  {
+    "lot": "lo2",
+    "flag": true,
+    "type": "L-SIZE",
+    "evidence": {
+      "n_cyclist": 30,
+      "inside_4_3_cyclist": 0.53,
+      "inside_4_3_peers_cyclist": 0.97,
+      "median_l_cyclist": 1.95,
+      "ratio_l_cyclist": 1.031,
+      "goi_y_scale_l_cyclist": 0.97,
+      "median_w_cyclist": 0.78,
+      "ratio_w_cyclist": 1.126,
+      "goi_y_scale_w_cyclist": 0.888,
+      "median_h_cyclist": 1.48,
+      "ratio_h_cyclist": 0.842,
+      "goi_y_scale_h_cyclist": 1.188
+    },
+    "rule": "batch_rule_size"
+  },
+  {
+    "lot": "lo3",
+    "flag": true,
+    "type": "L-YAW",
+    "evidence": {
+      "cyc_pairs": 17,
+      "cyc_reversed_share": 0.41
+    },
+    "rule": "batch_rule_yaw_cyclist"
+  },
+  {
+    "lot": "lo4",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "median_base_car": -1.699,
+      "n_car": 135,
+      "above_ground_car": 0.091,
+      "median_base_cyclist": -1.139,
+      "n_cyclist": 30,
+      "above_ground_cyclist": 0.213,
+      "ref_cyclist": -1.56,
+      "goi_y_dz_cyclist": -0.21,
+      "median_base_pedestrian": -1.567,
+      "n_pedestrian": 5,
+      "above_ground_pedestrian": 0.019
+    },
+    "rule": "batch_rule_base"
+  },
+  {
+    "lot": "lo4",
+    "flag": true,
+    "type": "L-SIZE",
+    "evidence": {
+      "n_car": 135,
+      "inside_4_3_car": 0.0,
+      "inside_4_3_peers_car": 0.57,
+      "median_l_car": 3.54,
+      "ratio_l_car": 0.877,
+      "goi_y_scale_l_car": 1.141,
+      "median_w_car": 1.49,
+      "ratio_w_car": 0.856,
+      "goi_y_scale_w_car": 1.168,
+      "median_h_car": 1.27,
+      "ratio_h_car": 0.852,
+      "goi_y_scale_h_car": 1.174
+    },
+    "rule": "batch_rule_size"
+  },
+  {
+    "lot": "lo4",
+    "flag": true,
+    "type": "L-XY",
+    "evidence": {
+      "n_car": 121,
+      "fit_dx": -0.3,
+      "fit_dy": -0.1,
+      "peers_dx": -0.05,
+      "peers_dy": 0.0,
+      "goi_y_dx": -0.25,
+      "goi_y_dy": -0.1
+    },
+    "rule": "batch_rule_xy"
+  },
+  {
+    "lot": "lo5",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo6",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "median_base_car": -1.23,
+      "n_car": 128,
+      "above_ground_car": 0.518,
+      "ref_car": -1.74,
+      "goi_y_dz_car": -0.52,
+      "median_base_cyclist": -0.89,
+      "n_cyclist": 59,
+      "above_ground_cyclist": 0.555,
+      "ref_cyclist": -1.56,
+      "goi_y_dz_cyclist": -0.55,
+      "median_base_pedestrian": -0.852,
+      "n_pedestrian": 5,
+      "above_ground_pedestrian": 0.873,
+      "ref_pedestrian": -1.46,
+      "goi_y_dz_pedestrian": -0.87
+    },
+    "rule": "batch_rule_base"
+  },
+  {
+    "lot": "lo6",
+    "flag": true,
+    "type": "L-YAW",
+    "evidence": {
+      "cyc_pairs": 27,
+      "cyc_reversed_share": 0.37
+    },
+    "rule": "batch_rule_yaw_cyclist"
+  }
+]
