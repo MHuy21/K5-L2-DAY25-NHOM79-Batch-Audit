@@ -1,0 +1,5 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo1,class,Car,dx/dy,-0.32/0.34,L-XY Car lech ngang dong loat so voi diem LiDAR,142,fit_dx=-0.40 dy=0.30 yaw=-11.2deg,fit_dx=-0.05 dy=0.00 yaw=-1.2deg,chua_xac_minh_v3
+lo3,class,Cyclist,dyaw,3.14159265,L-YAW Cyclist quay nguoc 180 do so voi lan xe va Car gan nhat,38,cyc_reversed_share=0.41 (7/17); right_lane 0d:180d=1:9,cyc_reversed_share=0.18 (3/17); right_lane 0d:180d=9:1,chua_xac_minh_v3
+lo4,class,Car,scale_l/w/h,1.14/1.16/1.18 (keep-base),L-SIZE Car bi co nho dong loat ~0.85-0.88x tren ca 6 frame,135,Car 3.54x1.49x1.27m (0% Bang 4.3); fit_dx=-0.3 dy=-0.1,Car 4.04x1.72x1.50m (50% Bang 4.3); fit_dx=0.0 dy=0.0,chua_xac_minh_v3
+lo6,lot,all,dz,-0.45 (+ manual CVAT),L-Z box bay cao hon mat duong ~0.52m o ca 6 frame,192,Car base=-1.23m (+0.518m tren dat); 135 co E2,Car base=-1.74m (+0.016m tren dat); 55 co E2,da_ra_soat_cvat_P1
