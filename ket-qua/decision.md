@@ -1,18 +1,16 @@
-# Quyết định cho 6 batch · Nhóm NHOM79
+# Quyết định cho 6 lô · NHOM79
 
-Seed QC: `random.seed("NHOM79")` · lệnh: `python scripts/qc_sample.py draw data --group NHOM79 --fixed ket-qua --out ket-qua/qc.csv` · số box: 60 (lo1 12, lo2 10, lo3 8, lo4 9, lo5 12, lo6 9)
+Mẫu QC được rút bằng `random.seed("NHOM79")` trên các file cuối trong `ket-qua/`. Đã chấm 60/60 box hợp lệ trong 50 m: lo1 12, lo2 10, lo3 8, lo4 9, lo5 12, lo6 9. Quyết định áp dụng cho **file sau sửa** ghi ở `diagnosis.json`. P1 đã xác nhận trực quan các box E6 của lo5 và lo6 trong CVAT; đây là bằng chứng mạnh hơn cờ script L-*.
 
-**Bản nháp, chưa chốt.** Cột quyết định lấy từ `batch_report_sau_sua.json`. Cột đếm lỗi lấy từ `qc.csv` tại thời điểm viết: mới có 17/60 dòng được điền (P1, lo5 và lo6). lo1 đến lo4 chưa ai QC. Điền xong thì chạy `python scripts/qc_sample.py summary ket-qua/qc.csv --data data --fixed ket-qua` và cập nhật lại bảng này.
+| Lô | Quyết định | Lỗi cả lô ban đầu và phép sửa giữ lại | QC sau sửa | Lý do |
+|---|---|---|---|---|
+| lo1 | **Release** | L-XY Car; dịch 142 Car dx −0,32 m, dy +0,34 m. Fit từ (−0,40; +0,30) về (−0,05; 0,00) m | 12 box, E2 chính 3/12, không mã lỗi chính nào >30% | L-XY biến mất. Cờ L-Z Cyclist còn +0,209 m, sát ngưỡng 0,20 m và chưa thấy lỗi lặp rõ trong QC; ghi theo dõi |
+| lo2 | **Release** | Cờ L-SIZE Cyclist chưa xác nhận thành lỗi cả lô; giữ bản gốc | 10 box, E3 chính 2/10 | Thử co giãn làm tỉ lệ đúng Bảng 4.3 giảm 53% xuống 47%; không có phép sửa chung cải thiện. Car phù hợp cỡ tham chiếu |
+| lo3 | **Release** | L-YAW Cyclist; xoay 38 box 180° | 8 box, E6 chính 1/8 | Tỉ lệ quay ngược Car gần nhất giảm 41% xuống 18% trên 17 cặp; P1 xác minh 2 box khác đều OK |
+| lo4 | **Release** | L-SIZE Car; co giãn 135 box với hệ số 1,14/1,16/1,18 và giữ đáy | 9 box, lỗi chính rải rác 2/9 | Trung vị Car từ 3,54 × 1,49 × 1,27 thành 4,04 × 1,72 × 1,50 m; cả cờ L-SIZE và L-XY biến mất; P1 xác minh 2 box khác đều OK |
+| lo5 | **Rework** | Không có cờ L-*; giữ bản gốc | E6 chính 8/12, tức 66,7%, ở nhiều frame | P1 xác nhận trực quan box ma; lỗi lặp sau khi giữ bản gốc, vượt ngưỡng 30% của quy tắc QC. Nguyên nhân gốc nghi model |
+| lo6 | **Rework** | L-Z cả lô đã sửa bằng dz −0,45 m và rà tay | Không còn E2 trong 9 box QC, nhưng E6 chính 4/9, tức 44,4% | Đáy Car cách đất giảm +0,52 xuống +0,016 m; lỗi cao đã hết ở mức cả lô. P1 xác nhận trực quan E6 còn lặp. L-Z gốc nghi quy trình, E6 còn lại nghi model |
 
-| Batch | Quyết định | Lỗi hàng loạt | Số lỗi `chinh` trong mẫu | Số lỗi `nang` | Nguyên nhân gốc | Số liệu |
-|---|---|---|---|---:|---|---|
-| lo1 | Release (tạm, chờ QC) | L-XY (Car), đã sửa | chưa QC (0/12 dòng) | chưa QC | — | Car dịch khớp (−0,40; +0,30) → (−0,05; 0,00) m sau `--dx -0.32 --dy 0.34` (142 Car); cờ L-XY mất. Còn L-Z Cyclist 0,209 m (sát ngưỡng 0,20 m) |
-| lo2 | Release (tạm, chờ QC) | không xác nhận được lỗi cả lô; cờ L-SIZE Cyclist coi là lỗi lẻ | chưa QC (0/10 dòng) | chưa QC | — | Còn cờ L-SIZE Cyclist (53% trong Bảng 4.3 so với 96%, n=30) nhưng Car đúng cỡ VF (4,39 × 1,83 × 1,56 m), đáy Car −1,75 m. Thử co giãn Cyclist trên bản sao tạm làm tỉ lệ trong Bảng 4.3 giảm 53% → 47%, nên không có hệ số sửa chung; không tạo `lo2_fixed.json` (`final_file` = ""). Lô khác nguồn 5 lô kia nên so chéo kém tin cậy. Chỉ mở 4 box Cyclist |
-| lo3 | Release (tạm, chờ QC) | L-YAW (Cyclist), đã sửa | chưa QC (0/8 dòng) | chưa QC | — | Cyclist ngược 41% (n=17) → 18% (n=17); cờ L-YAW mất ở `batch_report_sau_sua.json` |
-| lo4 | Release (tạm, chờ QC) | L-SIZE (Car), đã sửa | chưa QC (0/9 dòng) | chưa QC | — | Car 3,54 × 1,49 × 1,27 → 4,04 × 1,72 × 1,50 m, `--scale-l 1.14 --scale-w 1.16 --scale-h 1.18 --keep-base`; cờ L-SIZE và L-XY mất. Còn L-Z Cyclist 0,213 m (sát ngưỡng) |
-| lo5 | **Chưa chốt: Release hay Rework tùy xác minh E6** | không có (L-NONE trước và sau) | 8 (E6) trên 9 dòng đã điền | 0 | nếu Rework: model (cần `root_cause`) | P1 ghi E6 ("box giả") ở 8/9 box, `summary` gợi ý Rework (89% > 30%). Nhưng script báo lô sạch, và 8 box đó có 7–64 điểm LiDAR trong box (chỉ `s01f18 p27` có 7 điểm). Chưa phân biệt được box ma thật với việc mở nhầm box |
-| lo6 | **Chưa chốt: Release hay Rework tùy xác minh E6** | L-Z (mọi class), đã sửa | 4 (E6) trên 8 dòng đã điền | 0 | nếu Rework: model hoặc quy trình (cần `root_cause`) | Car đáy −1,23 → −1,74 m, cách đất 0,52 → 0,02 m với `dz −0.45`; cờ L-Z mất. P1 ghi E6 ở 4/8 box (50%), `summary` gợi ý Rework; 4 box này có 45–260 điểm trong box. Còn L-YAW 0,33 (n=15, sát ngưỡng) |
+Cờ L-Z Cyclist lo4 còn +0,213 m và L-YAW Cyclist lo6 còn 33% trên 15 cặp, đều gần ngưỡng; không dùng riêng các cờ này để kết luận Rework. Với lo5/lo6, Rework dựa vào E6 được xác nhận trực quan và tần suất QC. Sai sót về ngân sách: riêng P1 đã mở 200 box T4 (lo6 192, lo5 4, lo3 2, lo4 2), vượt ngân sách nhóm 160 lượt; tổng nhóm còn chờ nhật ký P2/P3.
 
-Luật quyết định nhóm dùng: **giữ luật trong README** (quyết định áp cho lô sau sửa, ghi ở `final_file`). Cụ thể: (1) lô nào `batch_report_sau_sua.json` không còn cờ trên class có đủ box và QC không thấy một mã lỗi nào lặp trên hơn 30% mẫu thì **Release**, các lỗi lẻ ghi vào phiếu lỗi; (2) cờ chỉ dựa trên vài box hoặc sát ngưỡng với mẫu nhỏ thì nhóm theo dõi bằng QC; nếu QC của lô đó thấy một mã lặp trên hơn 30% mẫu thì chuyển sang Rework, nếu bằng chứng vẫn mơ hồ thì Hold; (3) lô ghi Hold hoặc Rework phải có nguyên nhân gốc trong `diagnosis.json`; (4) phép sửa làm chỉ số xấu đi thì hoàn tác và xét lại, như với lo2. **Điểm khác README:** README xếp "bằng chứng mơ hồ" vào Hold; với lo2 nhóm chọn Release vì cờ chỉ ở một class (Cyclist, n=30) trong khi Car đúng cỡ, không có phép sửa chung nào cải thiện được; nếu QC của lo2 thấy một mã lỗi lặp trên hơn 30% mẫu thì đổi sang Rework.
-
-**Số box QC thực tế:** 60 box trong bán kính 50 m, mỗi lô ít nhất 8, seed `NHOM79`.
+Bằng chứng: `batch_report.json`, `batch_report_sau_sua.json`, `qc.csv`, `fix_log.csv`, `audit_log.csv`, `diagnosis.json`, và TK-1 đến TK-3. Mẫu QC không chứng minh được mọi lỗi E5 hoặc E8; đội model cần xử lý các box ma trước khi phát hành lo5/lo6.

@@ -15,4 +15,4 @@ Báo cáo [trước sửa](../../ket-qua/batch_report.json), [sau sửa](../../k
 
 Riêng P1 mở 200 box ở T4: 192 lo6, 4 lo5, 2 lo3, 2 lo4. Tổng này đã vượt ngân sách nhóm 40 lượt 160 lượt, chưa kể các lượt P2/P3 chưa có nhật ký. Đây là sai lệch lớn nhất giữa kế hoạch và thực tế. Lần sau cần dừng ở mẫu theo kế hoạch, sửa cả lô rồi xác minh trên box khác.
 
-T1 hiện chỉ có pre-label PointPillars 19 box cho `s01f21` và bản v1 Day 24 lưu ở repo cũ (11 box). Không có snapshot CVAT sau khi sửa 10 box, nên chưa đo được công sửa thực tế. Nhật ký T4 của P2/P3 chưa được gộp vào `audit_log.csv`; file hiện chỉ chứa phần P1. Coach chưa công bố đáp án/phản biện, nên chưa có kết luận sau phản biện hoặc `verdict_revised.json`.
+T1 đã có pre-label PointPillars 19 box cho `s01f21`, bản v1 Day 24 lưu ở repo cũ (11 box), và kết quả `checks.py` 9 cờ trên 8 box. Không có snapshot CVAT sau khi sửa 10 box, nên chưa đo được công sửa thực tế. Nhật ký T4 của P2/P3 chưa được gộp vào `audit_log.csv`; file hiện chỉ chứa phần P1. Coach chưa công bố đáp án/phản biện, nên chưa có kết luận sau phản biện hoặc `verdict_revised.json`.

@@ -14,7 +14,7 @@ T1: PointPillars sinh 19 box cho `s01f21`. Bản v1 của frame này trong repo 
 
 | Phần | Kết luận | Bằng chứng | Cần làm tiếp |
 |---|---|---|---|
-| T1 | Mới đo được khoảng cách pre-label đến Day 24 v1 | 19 box so với 11; chi phí để khớp v1 là 4,2 | Cần snapshot CVAT sau sửa để tính đủ ba phép so và chạy checks.py |
+| T1 | Đã so pre-label với Day 24 v1 và chạy checks.py | 19 box so với 11; chi phí khớp v1 là 4,2; checks.py tạo 9 cờ trên 8 box | Cần snapshot CVAT sau sửa để tính công sửa thực tế và đối chiếu lỗi script |
 | Vòng 1 · lo1, lo2 | lo1 lệch ngang Car; lo2 có cờ kích thước Cyclist nhưng chưa đủ chứng minh lỗi cả lô | lo1 fit ngang về (−0,05; 0,00) m sau sửa; thử co giãn lo2 làm tỉ lệ đúng Bảng 4.3 giảm 53% xuống 47% | Theo dõi Cyclist lo2 |
 | Vòng 2 · lo5, lo6 | lo6 đã sửa L-Z; lo5 có E6 lặp dù script báo L-NONE | lo6 đáy Car cách đất từ +0,52 xuống +0,016 m; QC lo5 E6 8/12 | Rework lo5 và lo6 để xử lý box ma |
 | Vòng 3 · lo3, lo4 | Giữ phép xoay Cyclist lo3 và co giãn Car lo4 | lo3 `s01f33 p23,p6` OK; lo4 `s04f27 p6`, `s02f06 p18` OK | Theo dõi cờ L-Z Cyclist lo4 sát ngưỡng |
