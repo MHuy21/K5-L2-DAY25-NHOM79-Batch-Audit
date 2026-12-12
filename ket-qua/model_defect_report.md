@@ -2,7 +2,7 @@
 
 ## 1. Tóm tắt
 
-Model PointPillars mắc lỗi cả lô ở 4 trong 6 lô, mỗi lô một kiểu khác nhau, nên không phải thói quen chung của model: **lo1** L-XY (toàn bộ 142 Car lệch tâm trung vị dx −0,32 m, dy +0,34 m), **lo3** L-YAW (Cyclist quay ngược, 41% theo script), **lo4** L-SIZE (Car co nhỏ 12–15% cả 3 chiều, 0% trong Bảng 4.3 so với 51–69% ở các lô khác), **lo6** L-Z (mọi class nổi cao khoảng 0,45–0,52 m so với mặt đất). lo5 không có lỗi cả lô; lo2 còn cờ L-SIZE trên Cyclist (thấp, 53% trong Bảng 4.3) mà nhóm chưa xác nhận được là lỗi cả lô hay do lo2 khác nguồn. Cả 4 lô hỏng đã sửa bằng `fix_lot.py`; chạy lại `batch_checks.py` thì cờ L-XY (lo1, lo4), L-SIZE (lo4), L-Z Car (lo6) và L-YAW (lo3) đều biến mất. Còn lại: L-YAW lo6 sát ngưỡng (0,33, n=15) và L-Z Cyclist ở lo1, lo4 (0,21 m, vừa quá ngưỡng 0,20 m).
+Model PointPillars mắc lỗi cả lô ở 4 trong 6 lô, mỗi lô một kiểu khác nhau, nên không phải thói quen chung của model: **lo1** L-XY (toàn bộ 142 Car lệch tâm trung vị dx −0,32 m, dy +0,34 m), **lo3** L-YAW (Cyclist quay ngược, 41% theo script), **lo4** L-SIZE (Car co nhỏ 12–15% cả 3 chiều, 0% trong Bảng 4.3 so với 51–69% ở các lô khác), **lo6** L-Z (mọi class nổi cao khoảng 0,45–0,52 m so với mặt đất). lo5 không có cờ L-* ở script, nhưng QC sau đó thấy E6 lặp 8/12 và trả Rework; lo2 còn cờ L-SIZE trên Cyclist (thấp, 53% trong Bảng 4.3) mà nhóm chưa xác nhận được là lỗi cả lô hay do lo2 khác nguồn. Cả 4 lô hỏng đã sửa bằng `fix_lot.py`; chạy lại `batch_checks.py` thì cờ L-XY (lo1, lo4), L-SIZE (lo4), L-Z Car (lo6) và L-YAW (lo3) đều biến mất. Còn lại: L-YAW lo6 sát ngưỡng (0,33, n=15) và L-Z Cyclist ở lo1, lo4 (0,21 m, vừa quá ngưỡng 0,20 m).
 
 ## 2. Lỗi theo class × khoảng cách × batch
 
@@ -42,7 +42,7 @@ Cách phân biệt: pre-label do model vẽ trên chính đám điểm LiDAR đ�
 | lo2 | **chưa kết luận** (nghiêng về model; bằng chứng mơ hồ) | Car 4,39 × 1,83 × 1,56 m khớp cỡ điển hình VF; đáy Car −1,75 m (tham chiếu −1,74). Cyclist còn cờ L-SIZE (trung vị cao 1,48 m, rộng 0,78 m, 53% trong Bảng 4.3 so với 96% ở lô khác). Thử co giãn `--scale-l 0.97 --scale-w 0.888 --scale-h 1.188` trên bản sao tạm kéo trung vị Cyclist về 1,89 × 0,70 × 1,75 m (đúng trung vị các lô khác) nhưng tỉ lệ trong Bảng 4.3 lại **giảm** 0,53 → 0,47, nên không áp. Hai kết quả mâu thuẫn: trung vị khớp mà phân bố không khớp, tức không phải một hệ số chung; có thể do lo2 khác nguồn các lô kia (không có `pp_id`, `warn`, `score`; có Truck, Bus) nên không so chéo được. Chỉ mở 4 box Cyclist, chưa đủ chắc |
 | lo3 | **model** (nhầm đầu và đuôi Cyclist) | `batch_report.json`: 41% Cyclist quay ngược Car gần nhất (n=17 cặp, ngưỡng 30%). Sửa yaw cho 38 Cyclist; sau sửa còn 18% (n=17), cờ L-YAW mất. Car yaw bình thường, nên lỗi riêng ở vật mảnh, đúng giả thuyết H3 |
 | lo4 | **model** (hệ số quy mô kích thước Car) | Car 3,54 × 1,49 × 1,27 m = 0,875 / 0,856 / 0,852 lần các lô khác, cả ba chiều cùng một tỉ lệ; 0% trong Bảng 4.3 (các lô khác 51–69%). `lo4_fixed.json` co giãn `--scale-l 1.14 --scale-w 1.16 --scale-h 1.18 --keep-base`: Car về 4,04 × 1,72 × 1,50 m, cờ L-SIZE và L-XY đều mất (L-XY là cảnh báo nhầm do box nhỏ kéo lệch độ dịch khớp) |
-| lo5 | không có lỗi cả lô | `batch_report.json` L-NONE, trước và sau. Đáy Car −1,62 m, cách đất 0,14 m (lớn nhất trong 5 lô không phải lo6, nhưng dưới ngưỡng 0,20 m) |
+| lo5 | không có cờ L-* từ script; QC E6 8/12 | `batch_report.json` L-NONE, trước và sau. Đáy Car −1,62 m, cách đất 0,14 m (lớn nhất trong 5 lô không phải lo6, nhưng dưới ngưỡng 0,20 m) |
 | lo6 | **quy trình** (độ cao hoặc phép chuyển toạ độ z) | Đáy Car −1,23 m so với −1,74 m; cách đất 0,52 m (Car), 0,56 m (Cyclist), 0,87 m (Pedestrian), đều ba class cùng nổi theo cùng một mức. Dịch `dz −0.45` cả lô: Car đáy −1,74 m, cách đất 0,02 m; cờ L-Z mất. Nguyên nhân cụ thể (độ cao lắp cảm biến hay phép chuyển toạ độ) chưa phân biệt được từ dữ liệu có |
 
 Hai nguyên nhân `quy trình` (lo1, lo6) cần đội model kiểm lại bước chuyển toạ độ sau suy luận cho các lô này. Hai nguyên nhân `model` (lo3, lo4) là hành vi ước lượng nhất quán của model trên class đó.
@@ -69,3 +69,9 @@ Bài học chung: ở Day 24, tin vào cờ của script đo mà không có đo 
 - **Box ngoài 50 m** và lỗi **đánh dấu bị che (E8)**: không đo.
 - **Lỗi chỉ ở một frame hoặc một dải khoảng cách:** trung vị cả lô che mất; bảng mục 2 chỉ nhìn ba dải, chưa tách theo frame.
 - **Camera:** chỉ xem camera ở số ít box (nghi L-YAW cần ≥ 2 lần camera); phần lớn kết luận dựa trên số đo từ box và điểm LiDAR.
+
+## 6. Bổ sung sau QC 60 box
+
+`qc.csv` đã chấm đủ 60 box trên file cuối: lo1 12, lo2 10, lo3 8, lo4 9, lo5 12, lo6 9. P1 xác nhận trực quan box ma E6 ở lo5 8/12 (66,7%) và lo6 4/9 (44,4%). Vì cùng lỗi lặp trên hơn 30% mẫu ở mỗi lô, nhóm chọn **Rework lo5 và lo6** sau sửa; bằng chứng và ví dụ ở [TK-4](tickets/TK-4.md). Lo5 vẫn L-NONE theo script cả lô, cho thấy quy tắc hiện tại bỏ sót E6 lặp. L-Z của lo6 đã được hạ; quyết định Rework còn lại dựa vào E6. Nguyên nhân gốc sau sửa nghi model, còn L-Z ban đầu nghi quy trình.
+
+Lỗi E6 của mẫu QC không cho biết chính xác tỉ lệ E6 trên toàn bộ lô; 12 và 9 box là mẫu kiểm. Các cờ E2/E3 trong bảng ở mục 2 là đầu ra script, không thay thế xác nhận box ma bằng CVAT.

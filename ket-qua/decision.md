@@ -13,4 +13,4 @@ Mẫu QC được rút bằng `random.seed("NHOM79")` trên các file cuối tro
 
 Cờ L-Z Cyclist lo4 còn +0,213 m và L-YAW Cyclist lo6 còn 33% trên 15 cặp, đều gần ngưỡng; không dùng riêng các cờ này để kết luận Rework. Với lo5/lo6, Rework dựa vào E6 được xác nhận trực quan và tần suất QC. Sai sót về ngân sách: riêng P1 đã mở 200 box T4 (lo6 192, lo5 4, lo3 2, lo4 2), vượt ngân sách nhóm 160 lượt; tổng nhóm còn chờ nhật ký P2/P3.
 
-Bằng chứng: `batch_report.json`, `batch_report_sau_sua.json`, `qc.csv`, `fix_log.csv`, `audit_log.csv`, `diagnosis.json`, và TK-1 đến TK-3. Mẫu QC không chứng minh được mọi lỗi E5 hoặc E8; đội model cần xử lý các box ma trước khi phát hành lo5/lo6.
+Bằng chứng: `batch_report.json`, `batch_report_sau_sua.json`, `qc.csv`, `fix_log.csv`, `audit_log.csv`, `diagnosis.json`, và TK-1 đến TK-4. Mẫu QC không chứng minh được mọi lỗi E5 hoặc E8; đội model cần xử lý các box ma trước khi phát hành lo5/lo6.
