@@ -1,0 +1,83 @@
+{
+  "group": "NHOM79",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "Car",
+      "fix": {
+        "dx": -0.32,
+        "dy": 0.34
+      },
+      "evidence": "Car fit (-0.40,+0.30) m ve (-0.05,0.00) m sau sua 142 box; QC 12 box, E2 chinh 3/12, khong lap tren 30%; co L-Z Cyclist 0.209 m sat nguong.",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 0,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Co L-SIZE Cyclist nhung khong xac nhan loi ca lo; phep co gian thu lam ty le trong Bang 4.3 xau di 53% xuong 47%; QC 10 box, E3 chinh 2/10.",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "dyaw": 3.14159265
+      },
+      "evidence": "Cyclist quay nguoc Car gan nhat giam 41% xuong 18% (17 cap); P1 mo hai box s01f33 p23,p6 sau sua va xac nhan OK; QC 8 box, E6 chinh 1/8.",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 2,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.14,
+        "scale_w": 1.16,
+        "scale_h": 1.18,
+        "keep_base": true
+      },
+      "evidence": "Car 3.54x1.49x1.27 m ve 4.04x1.72x1.50 m; het L-SIZE va L-XY; P1 mo s04f27 p6 va s02f06 p18 sau sua, ca hai OK; QC 9 box, ma chinh khong lap.",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 2,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Script khong co co L-*; QC 12 box, E6 chinh 8/12 (66.7%), P1 da xac nhan truc quan la box ma; 4 box QC bo sung OK. Loi E6 lap lai tren nhieu frame sau khi giu ban goc.",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 4,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "Car, Cyclist, Pedestrian",
+      "fix": {
+        "dz": -0.45
+      },
+      "evidence": "Da sua L-Z: day Car cach dat 0.52 m ve 0.016 m, co E2 giam 135 xuong 55; QC 9 box khong co E2 nhung E6 chinh 4/9 (44.4%), P1 xac nhan truc quan la box ma. Rework vi E6 con lap; nguyen nhan sau sua nghi model, loi L-Z goc nghi quy trinh.",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 192,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}

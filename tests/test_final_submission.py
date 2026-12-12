@@ -73,6 +73,20 @@ class FinalSubmissionTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "102"):
             check_member_reports(self.root, {"report/team/101_An.md"})
 
+    def test_alphanumeric_mssv_in_roster_report_and_final_gate(self):
+        from labkit.git_gate import FINAL_ADDITIONS, check_member_reports, team_members
+
+        (self.root / "TEAM.md").write_text(
+            "## Th\u00e0nh vi\u00ean\n\n| MSSV | Name | Role | Work |\n"
+            "| --- | --- | --- | --- |\n| 2A202603301 | Huy | P1 | QC |\n", encoding="utf-8")
+        report = "report/team/2A202603301_DuongManhHuy.md"
+        path = self.root / report
+        path.parent.mkdir(parents=True)
+        path.write_text("completed", encoding="utf-8")
+        self.assertEqual(team_members(self.root), {"2A202603301"})
+        check_member_reports(self.root, {report})
+        self.assertTrue(FINAL_ADDITIONS.fullmatch(report))
+
     def test_all_available_boxes_can_lock_a_sparse_lot_on_hold(self):
         ket, data = self.root / "ket-qua", self.root / "data"
         ket.mkdir()

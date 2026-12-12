@@ -1,0 +1,206 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo6,s01f43,p1,Pedestrian,2,P1,Y,E4,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p2,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f43,p3,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p4,Cyclist,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f43,p5,Cyclist,2,P1,Y,E1,nang,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p6,Car,2,P1,Y,E3,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p7,Cyclist,2,P1,Y,E1,nang,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p8,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f43,p9,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f43,p10,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p11,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p12,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p13,Cyclist,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f43,p14,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f43,p15,Cyclist,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f43,p16,Cyclist,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f43,p17,Car,2,P1,Y,E3,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p18,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f43,p19,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p20,Cyclist,2,P1,Y,E1,nang,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p21,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f43,p22,Cyclist,2,P1,Y,E1,nang,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p23,Cyclist,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p24,Car,2,P1,Y,E1,nang,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p25,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f43,p26,Car,2,P1,Y,E1,nang,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p27,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f43,p28,Cyclist,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f43,p29,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f43,p30,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f43,p31,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f43,p32,Cyclist,2,P1,Y,E1,nang,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p33,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f43,p34,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f43,p35,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f43,p36,Cyclist,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s01f43,them1,Pedestrian,2,P1,N,E5,chinh,box,Y,box them tay tai x=9.4 y=-10.7
+lo6,s01f43,them2,Pedestrian,2,P1,N,E5,chinh,box,Y,box them tay tai x=10.3 y=-11.1
+lo6,s01f56,p1,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p2,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p3,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f56,p4,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p5,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p6,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p7,Car,2,P1,Y,E3,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f56,p8,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p9,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p10,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p11,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f56,p12,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p13,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p14,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p15,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p16,Car,2,P1,Y,E1,nang,box,Y,suy tu ban xuat CVAT
+lo6,s01f56,p17,Car,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s01f56,p18,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p19,Car,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s01f56,p20,Pedestrian,2,P1,Y,E4,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f56,p21,Car,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s01f56,p22,Car,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s01f56,p23,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p24,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p25,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p26,Car,2,P1,Y,E7,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f56,p27,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p28,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s01f56,p29,Cyclist,2,P1,Y,E1,nang,box,Y,suy tu ban xuat CVAT
+lo6,s01f56,p30,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f56,p31,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p32,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p33,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p34,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p35,Car,2,P1,Y,E1,nang,box,Y,suy tu ban xuat CVAT
+lo6,s01f56,p36,Pedestrian,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p37,Car,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s01f56,p38,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s01f56,p39,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s01f56,p40,Car,2,P1,Y,E1,nang,box,Y,suy tu ban xuat CVAT
+lo6,s01f56,them3,Car,2,P1,N,E5,chinh,box,Y,box them tay tai x=-3.9 y=2.9
+lo6,s02f34,p1,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s02f34,p2,Cyclist,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s02f34,p3,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s02f34,p4,Cyclist,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s02f34,p5,Pedestrian,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s02f34,p6,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s02f34,p7,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s02f34,p8,Cyclist,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s02f34,p9,Car,2,P1,Y,E3,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s02f34,p10,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s02f34,p11,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s02f34,p12,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s02f34,p13,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s02f34,p14,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s02f34,p15,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s02f34,p16,Car,2,P1,Y,E3,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s02f34,p17,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s02f34,p18,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s02f34,p19,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s02f34,p20,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s02f34,p21,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s02f34,p22,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s02f34,p23,Car,2,P1,Y,E7,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s02f34,p24,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s02f34,p25,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s02f34,p26,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s02f34,p27,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s02f34,p28,Cyclist,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s02f34,p29,Car,2,P1,Y,E3,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s02f34,p30,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p1,Car,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s03f57,p2,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s03f57,p3,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p4,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s03f57,p5,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p6,Car,2,P1,Y,E4,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s03f57,p7,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p8,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p9,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s03f57,p10,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p11,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p12,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s03f57,p13,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p14,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p15,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s03f57,p16,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s03f57,p17,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p18,Car,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s03f57,p19,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p20,Car,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s03f57,p21,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p22,Cyclist,2,P1,Y,E3,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s03f57,p23,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p24,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p25,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p26,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p27,Car,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s03f57,p28,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p29,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p30,Car,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s03f57,p31,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p32,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p33,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p34,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p35,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p36,Car,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s03f57,p37,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p38,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,p39,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s03f57,them4,Bus,2,P1,N,E5,chinh,box,Y,box them tay tai x=-25.1 y=3.3
+lo6,s04f47,p1,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s04f47,p2,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,p3,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s04f47,p4,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s04f47,p5,Car,2,P1,Y,E3,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s04f47,p6,Car,2,P1,Y,E3,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s04f47,p7,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,p8,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s04f47,p9,Car,2,P1,Y,E3,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s04f47,p10,Pedestrian,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,p11,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,p12,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,p13,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,p14,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,p15,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,p16,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,p17,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,p18,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,p19,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,p20,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s04f47,them5,Car,2,P1,N,E5,chinh,box,Y,box them tay tai x=27.8 y=-0.9
+lo6,s05f41,p1,Car,2,P1,Y,E3,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s05f41,p2,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s05f41,p3,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p4,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p5,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p6,Car,2,P1,Y,,,box,,"da xem, khong sua"
+lo6,s05f41,p7,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s05f41,p8,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s05f41,p9,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p10,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p11,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p12,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p13,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p14,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p15,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p16,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p17,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p18,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s05f41,p19,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p20,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p21,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p22,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p23,Car,2,P1,Y,E6,chinh,box,Y,suy tu ban xuat CVAT: box bi xoa
+lo6,s05f41,p24,Car,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p25,Car,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo6,s05f41,p26,Cyclist,2,P1,Y,E6,chinh,box,N,suy tu ban xuat CVAT: box bi xoa; giu lai vi so lieu khong phan dinh
+lo6,s05f41,p27,Cyclist,2,P1,Y,E2,chinh,box,Y,suy tu ban xuat CVAT
+lo5,s01f40,p18,Car,2,P1,Y,OK,,box,,P1: vat that; box nam o vi tri xe thu du lieu
+lo5,s01f40,p27,Cyclist,2,P1,Y,OK,,box,,
+lo5,s01f40,p32,Cyclist,2,P1,Y,OK,,box,,
+lo5,s02f33,p26,Car,2,P1,Y,OK,,box,,
+lo3,s01f33,p23,Cyclist,3,P1,Y,OK,,box,,pp_id 802; P1 xac nhan OK sau sua yaw
+lo3,s01f33,p6,Cyclist,3,P1,Y,OK,,box,,pp_id 882; P1 xac nhan OK sau sua yaw
+lo4,s04f27,p6,Car,3,P1,Y,OK,,box,,pp_id 745; P1 xac nhan OK sau sua kich thuoc
+lo4,s02f06,p18,Car,3,P1,Y,OK,,box,,pp_id 427; P1 xac nhan OK sau sua kich thuoc
