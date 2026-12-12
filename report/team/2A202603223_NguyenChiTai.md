@@ -20,14 +20,14 @@
 
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
 | --- | --- | --- | --- |
-| T1 · Frame đo mốc đối chiếu | Đã chuẩn bị bản nhãn Day 24 v1 (`local/day24_v1.csv`, 11 box trên `s01f21` từ `r2_L1_K2.csv`). | Chưa có tệp `t1_pp.json` từ repo Day 14 nên chuyển ưu tiên sang T4–T6 theo mục 5 kế hoạch. | Bổ sung đo `prelabel.py cost` ngay khi có `t1_pp.json`. |
+| T1 · Frame đo mốc đối chiếu | P1 đã sinh `t1_pp.json` cho `s01f21` (19 box); bản Day 24 v1 có 11 box | `prelabel_report.md` đã tính chi phí khớp v1 4,2 và `checks.py` có 9 cờ trên 8 box | Task CVAT T1 chưa được tạo/sửa, nên chưa có snapshot cuối để tính chi phí thực tế |
 | Lô của tôi ở vòng 1 (`lo5`, `lo6`) | `lo5` không có lỗi cả lô (`L-NONE`); `lo6` bị lỗi `L-Z` rõ rệt toàn lô, còn `L-YAW` yếu cần xem camera. | `lo6`: đáy Car `−1,23 m` (+0,518 m trên đất, n=128), Cyclist +0,555 m (n=59), 135 cờ E2; `lo5`: không vượt ngưỡng cả lô (74 cờ lẻ). | Chuyển đề xuất cho P1 mở box xác nhận, hạ `dz` cho `lo6` và kiểm tra camera cho `L-YAW`. |
 | Lô của tôi ở vòng 2 (`lo3`, `lo4`) | `lo3` bị `L-YAW` ở Cyclist (quay ngược 180°); `lo4` bị `L-SIZE` ở Car (co nhỏ 12–15% cả 3 chiều). | `lo3`: 41% (7/17) Cyclist ngược Car, làn phải (`y < −1,5`) Cyclist 0°:180° = 1:9 ngược hẳn Car (25:6). `lo4`: Car `3,54 × 1,49 × 1,27 m` (0% Bảng 4.3) lặp đều cả 6 frame. | Đã sửa `lo3` và `lo4`, xác minh lại bằng `batch_checks.py` và QC 17/17 box đều đạt **Release**. |
 | Lô của tôi ở vòng 3 (`lo1`, `lo2`) | `lo1_fixed.json` của P2 khử sạch cờ `L-XY`; `lo2` giữ nguyên không sửa. | `lo1`: 142 Car dịch `dx = −0,32, dy = +0,34` đưa `fit_dx/dy` từ `(−0,40; +0,30)` về `(−0,05; 0,00) m`. `lo2`: Car khớp cỡ VF (`4,39 × 1,83 × 1,56 m`), QC của P2 đạt Release (2/10 lỗi `chinh`). | Theo dõi cờ `L-Z` Cyclist sát ngưỡng ở `lo1` (+0,209 m) và `L-SIZE` Cyclist ở `lo2`. |
 | Một cảnh báo của script mà tôi cho là nhầm | `lo4: L-XY` và `lo4: L-Z (Cyclist)` là cảnh báo nhầm. | Chỉ scale kích thước Car ở `lo4` là `fit_dx/dy` tự về `(0,0; 0,0)` (chứng tỏ `L-XY` do box nhỏ kéo lệch). Đáy Cyclist ở `lo4` biến thiên mạnh theo địa hình từng frame (`−0,93 m` ở `s03f52` đến `−2,41 m` ở `s04f07`), không phải dịch cao độ đồng loạt. | Không dịch `dx/dy` hay `dz` cho `lo4`, tránh làm sai lệch các box đúng. |
 | Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | `lo4` · `s05f09 p1` (`pp_id=949`, Car) | Ngay cả sau khi scale cả lô Car lên `1,14/1,16/1,18`, box này vẫn chỉ dài `2,77 m` (< ngưỡng 3,23 m, cờ E3) và đáy cao `+0,36 m` (cờ E2), dù có 192 điểm LiDAR bên trong. | Ghi nhận lỗi E3 mức `chinh` trong `qc.csv` và đưa vào danh sách ví dụ của `TK-2.md` để đội model xử lý lỗi lẻ. |
 
-Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: Cờ `L-Z` trên Cyclist ở `lo1` (+0,209 m) và `lo4` (+0,213 m) nằm ngay sát ngưỡng 0,20 m, cùng với kết quả QC của P1 ở `lo5`/`lo6` có tỉ lệ E6 rất cao (8/9 và 4/8) dù `batch_checks.py` báo `lo5` sạch — cần đối chiếu lại khi công bố đáp án ở T7.
+Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: Cờ `L-Z` trên Cyclist ở `lo1` (+0,209 m) và `lo4` (+0,213 m) nằm ngay sát ngưỡng 0,20 m, cùng với kết quả QC của P1 ở `lo5`/`lo6` có tỉ lệ E6 rất cao (8/12 và 4/9) dù `batch_checks.py` báo `lo5` sạch — cần đối chiếu lại khi công bố đáp án ở T7.
 
 ## 3. Exit ticket
 
