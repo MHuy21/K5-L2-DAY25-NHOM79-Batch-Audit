@@ -1,26 +1,26 @@
 lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
-lo1,s01f29,p9,Cyclist,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,,,,
-lo1,s01f29,p13,Cyclist,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,,,,
-lo1,s01f59,p17,Pedestrian,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,,,,
-lo1,s01f59,p24,Cyclist,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,,,,
-lo1,s03f21,p1,Car,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,,,,
-lo1,s03f21,p2,Pedestrian,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,,,,
-lo1,s03f21,p11,Car,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,,,,
-lo1,s03f21,p24,Car,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,,,,
-lo1,s03f49,p7,Cyclist,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,,,,
-lo1,s03f49,p8,Cyclist,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,,,,
-lo1,s05f39,p19,Car,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,,,,
-lo1,s05f39,p29,Car,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,,,,
-lo2,s01f44,p6,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p20,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p27,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p30,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p31,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s03f33,p5,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p12,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p24,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p28,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p30,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo1,s01f29,p9,Cyclist,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,P2,OK,,do so LiDAR chua xem camera; Cyclist day +0.18m 100 diem
+lo1,s01f29,p13,Cyclist,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,P2,OK,,do so LiDAR chua xem camera; Cyclist day +0.04m 203 diem
+lo1,s01f59,p17,Pedestrian,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,P2,E2,chinh,do so LiDAR chua xem camera; Pedestrian day +0.41m; dai 1.06m cung ngoai B4.3
+lo1,s01f59,p24,Cyclist,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,P2,E2,chinh,do so LiDAR chua xem camera; Cyclist day +0.93m nhung chi 20 diem nen mat dat kem chac
+lo1,s03f21,p1,Car,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,P2,E6,chinh,do so LiDAR chua xem camera; box nam tren xe ta (cach 0.4m) nghi la chinh xe thu du lieu
+lo1,s03f21,p2,Pedestrian,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,P2,E6,chinh,do so LiDAR chua xem camera; Pedestrian 36.5m 0 diem LiDAR trong box
+lo1,s03f21,p11,Car,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,P2,E2,chinh,do so LiDAR chua xem camera; Car day +0.40m 561 diem
+lo1,s03f21,p24,Car,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,P2,OK,,do so LiDAR chua xem camera; Car 45m kich thuoc va day dung
+lo1,s03f49,p7,Cyclist,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,P2,OK,,do so LiDAR chua xem camera; Cyclist 158 diem cung huong Car
+lo1,s03f49,p8,Cyclist,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,P2,E3,nhe,do so LiDAR chua xem camera; Cyclist dai 1.53m < 1.6m (ngoai B4.3 nhe) 44.5m 10 diem
+lo1,s05f39,p19,Car,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,P2,E2,nhe,do so LiDAR chua xem camera; Car chim 0.30m sat nguong
+lo1,s05f39,p29,Car,cda19e039350c6cb8b929b0204dc5264c00dd07825e4d72861b82c985394757b,P2,OK,,do so LiDAR chua xem camera; Car 850 diem day +0.07m
+lo2,s01f44,p6,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E3,chinh,do so LiDAR chua xem camera; Cyclist cao 0.92m << 1.4m; day +0.48m
+lo2,s01f44,p20,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,do so LiDAR chua xem camera; Car 2498 diem day +0.14m
+lo2,s01f44,p27,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,do so LiDAR chua xem camera; Car 38m chi 5 diem; can xem camera xem co phai box ma
+lo2,s01f44,p30,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E3,nhe,do so LiDAR chua xem camera; Car cao 1.36m < 1.4m
+lo2,s01f44,p31,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,do so LiDAR chua xem camera; Cyclist day -0.03m
+lo2,s03f33,p5,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E3,chinh,do so LiDAR chua xem camera; Car cao 1.30m thap hon 1.55m dien hinh 16%
+lo2,s05f28,p12,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,do so LiDAR chua xem camera; Pedestrian dung co
+lo2,s05f28,p24,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,do so LiDAR chua xem camera; Cyclist 46.9m 49 diem
+lo2,s05f28,p28,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E3,nhe,do so LiDAR chua xem camera; Cyclist cao 1.38m < 1.4m
+lo2,s05f28,p30,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E2,nhe,do so LiDAR chua xem camera; Car day +0.32m sat nguong 0.3m
 lo3,s03f14,p25,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,75 diem; dz +0.28m; yaw lech Car 2.8 do sau sua
 lo3,s03f45,p3,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,E2,nhe,74 diem; day cao hon mat dat +0.62m; yaw OK (4.3 do)
 lo3,s03f45,p15,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,1091 diem; dz +0.16m; kich thuoc dat Bang 4.3
